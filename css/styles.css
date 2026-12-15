@@ -464,6 +464,38 @@ button:focus-visible {
   color: var(--muted);
   font-size: 18px;
   line-height: 1.8;
+.pdf-section {
+  margin-top: 44px;
+}
+
+.pdf-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.pdf-actions .section-kicker {
+  margin: 0;
+}
+
+.pdf-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.pdf-viewer {
+  display: block;
+  width: 100%;
+  height: min(82vh, 900px);
+  min-height: 520px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--panel);
+}
+
 }
 
 .article-body h2 {
@@ -635,6 +667,16 @@ button:focus-visible {
 
   .work-article {
     padding-top: 78px;
+  }
+
+  .pdf-actions {
+    align-items: start;
+    flex-direction: column;
+  }
+
+  .pdf-viewer {
+    height: 72vh;
+    min-height: 460px;
   }
 }
 
