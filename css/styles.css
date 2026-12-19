@@ -271,6 +271,16 @@ button:focus-visible {
   align-items: start;
 }
 
+.about-portrait {
+  display: block;
+  width: min(100%, 300px);
+  aspect-ratio: 1;
+  margin-top: 28px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  object-fit: cover;
+}
+
 .about-copy {
   margin: 0;
   color: var(--muted);
@@ -651,6 +661,11 @@ button:focus-visible {
   .about-grid {
     grid-template-columns: 1fr;
     gap: 24px;
+  }
+
+  .about-portrait {
+    width: min(100%, 220px);
+    margin-top: 20px;
   }
 
   .detail-list {
